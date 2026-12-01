@@ -1,11 +1,11 @@
 {
   "name": "NoFogBruh",
-  "version_number": "2.1.6",
+  "version_number": "2.1.7",
   "website_url": "https://github.com/Vapok/NoFogBruh",
   "description": "A Valheim Mod that Removes Fog from the Game.  No Fog Bruh!",
   "dependencies": [
     "denikson-BepInExPack_Valheim-5.4.2360",
-    "ValheimModding-Jotunn-2.30.2",
+    "ValheimModding-Jotunn-2.30.3",
     "ValheimModding-YamlDotNet-16.3.1"
   ]
 }
